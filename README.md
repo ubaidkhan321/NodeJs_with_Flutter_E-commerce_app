@@ -1,3 +1,32 @@
+### 🛒 E-commerce App (Flutter + Node.js + MongoDB)
+
+- A full-stack E-commerce mobile application built with Flutter for the frontend and Node.js (Express.js) for the backend, using MongoDB as the database. The app follows clean architecture principles with MVVM and efficient state management using Provider.
+
+## 🚀 Features
+ 
+ ### User Features
+- User Sign Up & Login
+- Secure authentication with backend APIs
+- Persistent login session
+- Browse products with categories
+- View product details
+- Add to cart & place orders
+- Payment Gateway Integration (for secure online payments)
+- View order history
+- Add order
+- View profile
+- Edit Profile
+
+### Admin Features
+- Admin Sign Up & Login
+- Secure authentication with backend APIs
+- Persistent login session
+- Add new products
+- Update existing products
+- Delete products
+- Get/View all products
+- Manage product listings dynamically
+
 <h3 align="center">App Screenshots</h3>
 
 <h2 align="left">User Role</h2>
